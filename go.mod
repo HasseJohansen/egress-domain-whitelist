@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/cilium/ebpf v0.22.0
-	github.com/miekg/dns v1.1.74
+	github.com/miekg/dns v1.1.75
 )
 
 require (
